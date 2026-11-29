@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T20:42:17+00:00",
- "count": 6,
+ "generated_at": "2026-11-29T08:14:06+00:00",
+ "count": 8,
  "jobs": [
   {
    "title": "Senior Software Developer",
@@ -61,13 +61,13 @@
     "digital nomad"
    ],
    "posted_at": "2026-11-27T00:00:03+00:00",
-   "age_days": 1.9
+   "age_days": 2.3
   },
   {
    "title": "Senior Frontend Developer React/TypeScript \u2013 Designsystem, Web Components, Barrierefreiheit (m/w/d)",
    "company": "Rockstardevelopers GmbH",
    "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-   "location": "Stuttgart",
+   "location": "Berlin",
    "remote": true,
    "source": "arbeitnow",
    "score": 16,
@@ -86,8 +86,8 @@
     "unbefristeter arbeitsvertrag",
     "berufserfahren"
    ],
-   "posted_at": "2026-11-28T17:00:47+00:00",
-   "age_days": 0.2
+   "posted_at": "2026-11-28T21:17:31+00:00",
+   "age_days": 0.5
   },
   {
    "title": "Software Engineer - Backend",
@@ -109,7 +109,7 @@
     "programming"
    ],
    "posted_at": "2026-11-27T02:41:10+00:00",
-   "age_days": 1.8
+   "age_days": 2.2
   },
   {
    "title": "D\u00e9veloppeur\u00b7se Back-end senior : nouvelle app avec +1M users pr\u00eate \u00e0 passer un cap !",
@@ -133,7 +133,7 @@
     "professionnel / exp\u00e9riment\u00e9"
    ],
    "posted_at": "2026-11-28T18:30:43+00:00",
-   "age_days": 0.1
+   "age_days": 0.6
   },
   {
    "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
@@ -155,6 +155,29 @@
     "berufserfahren"
    ],
    "posted_at": "2026-11-28T17:30:47+00:00",
+   "age_days": 0.6
+  },
+  {
+   "title": "Senior AI Engineer Kunden-Service",
+   "company": "QuBit Consulting & Solutions AG",
+   "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
+   "location": "Homeoffice",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 8,
+   "matched_skills": [
+    "python",
+    "llm",
+    "ai",
+    "rag"
+   ],
+   "tags": [
+    "ai-engineering & adoption",
+    "remote",
+    "experienced",
+    "freelance"
+   ],
+   "posted_at": "2026-11-29T06:31:21+00:00",
    "age_days": 0.1
   },
   {
@@ -177,7 +200,28 @@
     "freelance"
    ],
    "posted_at": "2026-11-28T06:51:30+00:00",
-   "age_days": 0.6
+   "age_days": 1.1
+  },
+  {
+   "title": "Senior Product Engineer, IMS (all genders)",
+   "company": "Distribusion Technologies",
+   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
+   "location": "Remote job",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 4,
+   "matched_skills": [
+    "python",
+    "ai"
+   ],
+   "tags": [
+    "technology",
+    "remote",
+    "experienced",
+    "fulltime permanent"
+   ],
+   "posted_at": "2026-11-29T06:31:14+00:00",
+   "age_days": 0.1
   }
  ]
 }
