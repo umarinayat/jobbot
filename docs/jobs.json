@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T08:14:06+00:00",
- "count": 8,
+ "generated_at": "2026-11-29T21:06:24+00:00",
+ "count": 3,
  "jobs": [
   {
    "title": "Senior Software Developer",
@@ -61,33 +61,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-11-27T00:00:03+00:00",
-   "age_days": 2.3
-  },
-  {
-   "title": "Senior Frontend Developer React/TypeScript \u2013 Designsystem, Web Components, Barrierefreiheit (m/w/d)",
-   "company": "Rockstardevelopers GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-   "location": "Berlin",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 16,
-   "matched_skills": [
-    "react",
-    "node",
-    "typescript",
-    "javascript",
-    "next.js",
-    "express",
-    "ai"
-   ],
-   "tags": [
-    "remote",
-    "software development",
-    "unbefristeter arbeitsvertrag",
-    "berufserfahren"
-   ],
-   "posted_at": "2026-11-28T21:17:31+00:00",
-   "age_days": 0.5
+   "age_days": 2.9
   },
   {
    "title": "Software Engineer - Backend",
@@ -109,118 +83,27 @@
     "programming"
    ],
    "posted_at": "2026-11-27T02:41:10+00:00",
-   "age_days": 2.2
+   "age_days": 2.8
   },
   {
-   "title": "D\u00e9veloppeur\u00b7se Back-end senior : nouvelle app avec +1M users pr\u00eate \u00e0 passer un cap !",
-   "company": "iara.",
-   "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
-   "location": "Paris",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 11,
-   "matched_skills": [
-    "node",
-    "node.js",
-    "typescript",
-    "mongodb"
-   ],
-   "tags": [
-    "remote",
-    "software development",
-    "auto-entrepreneur/ind\u00e9pendant",
-    "freelance",
-    "professionnel / exp\u00e9riment\u00e9"
-   ],
-   "posted_at": "2026-11-28T18:30:43+00:00",
-   "age_days": 0.6
-  },
-  {
-   "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
-   "company": "ALPHA Software GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
-   "location": "Berlin",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 8,
-   "matched_skills": [
-    "typescript",
-    "javascript",
-    "python"
-   ],
-   "tags": [
-    "remote",
-    "software development",
-    "unbefristeter arbeitsvertrag",
-    "berufserfahren"
-   ],
-   "posted_at": "2026-11-28T17:30:47+00:00",
-   "age_days": 0.6
-  },
-  {
-   "title": "Senior AI Engineer Kunden-Service",
-   "company": "QuBit Consulting & Solutions AG",
-   "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
-   "location": "Homeoffice",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 8,
-   "matched_skills": [
-    "python",
-    "llm",
-    "ai",
-    "rag"
-   ],
-   "tags": [
-    "ai-engineering & adoption",
-    "remote",
-    "experienced",
-    "freelance"
-   ],
-   "posted_at": "2026-11-29T06:31:21+00:00",
-   "age_days": 0.1
-  },
-  {
-   "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
-   "company": "QuBit Consulting & Solutions AG",
-   "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
-   "location": "Homeoffice",
+   "title": "Shopify Front- und Backend-Entwickler",
+   "company": "Nature Heart NEM GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/shopify-front-und-backend-entwickler-nidderau-272277",
+   "location": "Nidderau",
    "remote": true,
    "source": "arbeitnow",
    "score": 5,
    "matched_skills": [
-    "llm",
-    "ai",
-    "rag"
+    "typescript",
+    "javascript"
    ],
    "tags": [
-    "ai-engineering & adoption",
     "remote",
-    "experienced",
-    "freelance"
+    "web development",
+    "unbefristeter arbeitsvertrag",
+    "berufserfahren"
    ],
-   "posted_at": "2026-11-28T06:51:30+00:00",
-   "age_days": 1.1
-  },
-  {
-   "title": "Senior Product Engineer, IMS (all genders)",
-   "company": "Distribusion Technologies",
-   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
-   "location": "Remote job",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 4,
-   "matched_skills": [
-    "python",
-    "ai"
-   ],
-   "tags": [
-    "technology",
-    "remote",
-    "experienced",
-    "fulltime permanent"
-   ],
-   "posted_at": "2026-11-29T06:31:14+00:00",
+   "posted_at": "2026-11-29T19:30:58+00:00",
    "age_days": 0.1
   }
  ]
