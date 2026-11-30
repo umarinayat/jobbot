@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T09:21:36+00:00",
- "count": 3,
+ "generated_at": "2026-11-30T16:13:33+00:00",
+ "count": 4,
  "jobs": [
   {
    "title": "Senior Software Developer",
@@ -61,7 +61,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-11-27T00:00:03+00:00",
-   "age_days": 3.4
+   "age_days": 3.7
   },
   {
    "title": "Software Engineer - Backend",
@@ -83,7 +83,29 @@
     "programming"
    ],
    "posted_at": "2026-11-27T02:41:10+00:00",
-   "age_days": 3.3
+   "age_days": 3.6
+  },
+  {
+   "title": "Software Engineer in Test",
+   "company": "Previse Systems AG",
+   "url": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
+   "location": "Z\u00fcrich",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 5,
+   "matched_skills": [
+    "javascript",
+    "python"
+   ],
+   "tags": [
+    "remote",
+    "quality assurance",
+    "inspection",
+    "indefinite contract (unbefristeter arbeitsvertrag)",
+    "professional / experienced"
+   ],
+   "posted_at": "2026-11-30T11:00:53+00:00",
+   "age_days": 0.2
   },
   {
    "title": "Remote Fullstack Developer (Java/ React) \u2013 Deutsch)",
@@ -103,7 +125,7 @@
     "unbefristeter arbeitsvertrag"
    ],
    "posted_at": "2026-11-29T22:00:52+00:00",
-   "age_days": 0.5
+   "age_days": 0.8
   }
  ]
 }
