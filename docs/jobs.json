@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T15:31:57+00:00",
- "count": 1,
+ "generated_at": "2026-12-04T13:29:42+00:00",
+ "count": 4,
  "jobs": [
   {
    "title": "Full-Stack Developer",
@@ -48,7 +48,68 @@
     "datadog"
    ],
    "posted_at": "2026-11-29T18:56:57",
-   "age_days": 3.9
+   "age_days": 4.8
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "sustaind GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-software-engineer-berlin-186219",
+   "location": "Berlin",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 9,
+   "matched_skills": [
+    "react",
+    "typescript",
+    "postgres",
+    "llm"
+   ],
+   "tags": [
+    "remote",
+    "software development",
+    "unbefristeter arbeitsvertrag",
+    "berufserfahren"
+   ],
+   "posted_at": "2026-12-04T10:31:24+00:00",
+   "age_days": 0.1
+  },
+  {
+   "title": "Staff Software Engineer",
+   "company": "Freenome",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+   "location": "Worldwide",
+   "remote": true,
+   "source": "remoteok",
+   "score": 8,
+   "matched_skills": [
+    "typescript",
+    "javascript",
+    "python"
+   ],
+   "tags": [
+    "programming"
+   ],
+   "posted_at": "2026-12-03T05:40:22+00:00",
+   "age_days": 1.3
+  },
+  {
+   "title": "Data Engineer (Senior /Staff level)",
+   "company": "Joko",
+   "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
+   "location": "Remote",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 4,
+   "matched_skills": [
+    "python",
+    "ai"
+   ],
+   "tags": [
+    "data & operations",
+    "full time"
+   ],
+   "posted_at": "2026-12-04T03:43:03+00:00",
+   "age_days": 0.4
   }
  ]
 }
