@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T13:29:42+00:00",
+ "generated_at": "2026-12-05T08:43:14+00:00",
  "count": 4,
  "jobs": [
   {
@@ -48,30 +48,28 @@
     "datadog"
    ],
    "posted_at": "2026-11-29T18:56:57",
-   "age_days": 4.8
+   "age_days": 5.6
   },
   {
-   "title": "Senior Software Engineer",
-   "company": "sustaind GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-software-engineer-berlin-186219",
-   "location": "Berlin",
+   "title": "Software Engineer, Developer Relations",
+   "company": "Vultr",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+   "location": "Asia",
    "remote": true,
-   "source": "arbeitnow",
-   "score": 9,
+   "source": "remoteok",
+   "score": 8,
    "matched_skills": [
-    "react",
-    "typescript",
-    "postgres",
-    "llm"
+    "javascript",
+    "next.js",
+    "flask",
+    "fastapi",
+    "ai"
    ],
    "tags": [
-    "remote",
-    "software development",
-    "unbefristeter arbeitsvertrag",
-    "berufserfahren"
+    "marketing"
    ],
-   "posted_at": "2026-12-04T10:31:24+00:00",
-   "age_days": 0.1
+   "posted_at": "2026-12-04T08:00:06+00:00",
+   "age_days": 1.0
   },
   {
    "title": "Staff Software Engineer",
@@ -90,26 +88,25 @@
     "programming"
    ],
    "posted_at": "2026-12-03T05:40:22+00:00",
-   "age_days": 1.3
+   "age_days": 2.1
   },
   {
-   "title": "Data Engineer (Senior /Staff level)",
-   "company": "Joko",
-   "url": "https://www.arbeitnow.com/jobs/companies/joko/remote-data-engineer-senior-staff-level-226028",
-   "location": "Remote",
+   "title": "Staff Engineer, Mobile",
+   "company": "Healthie",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+   "location": "Worldwide",
    "remote": true,
-   "source": "arbeitnow",
+   "source": "remoteok",
    "score": 4,
    "matched_skills": [
-    "python",
+    "react",
     "ai"
    ],
    "tags": [
-    "data & operations",
-    "full time"
+    "programming"
    ],
-   "posted_at": "2026-12-04T03:43:03+00:00",
-   "age_days": 0.4
+   "posted_at": "2026-12-04T05:40:10+00:00",
+   "age_days": 1.1
   }
  ]
 }
