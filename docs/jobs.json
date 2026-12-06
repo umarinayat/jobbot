@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T08:28:22+00:00",
- "count": 4,
+ "generated_at": "2026-12-06T21:02:44+00:00",
+ "count": 6,
  "jobs": [
   {
    "title": "Full-Stack Developer",
@@ -48,7 +48,28 @@
     "datadog"
    ],
    "posted_at": "2026-11-29T18:56:57",
-   "age_days": 6.6
+   "age_days": 7.1
+  },
+  {
+   "title": "Forward Deployed Engineer (Brisbane)",
+   "company": "Assignar",
+   "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+   "location": "Oceania",
+   "remote": true,
+   "source": "remoteok",
+   "score": 10,
+   "matched_skills": [
+    "react",
+    "typescript",
+    "next.js",
+    "postgres",
+    "ai"
+   ],
+   "tags": [
+    "programming"
+   ],
+   "posted_at": "2026-12-05T13:40:04+00:00",
+   "age_days": 1.3
   },
   {
    "title": "Software Engineer, Developer Relations",
@@ -69,7 +90,7 @@
     "marketing"
    ],
    "posted_at": "2026-12-04T08:00:06+00:00",
-   "age_days": 2.0
+   "age_days": 2.5
   },
   {
    "title": "Staff Software Engineer",
@@ -88,7 +109,28 @@
     "programming"
    ],
    "posted_at": "2026-12-03T05:40:22+00:00",
-   "age_days": 3.1
+   "age_days": 3.6
+  },
+  {
+   "title": "Principal Test Engineer",
+   "company": "VertiGIS Group",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
+   "location": "Homeoffice",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 4,
+   "matched_skills": [
+    "python",
+    "ai"
+   ],
+   "tags": [
+    "product development",
+    "remote",
+    "mid",
+    "fulltime permanent"
+   ],
+   "posted_at": "2026-12-06T15:31:12+00:00",
+   "age_days": 0.2
   },
   {
    "title": "Staff Engineer, Mobile",
@@ -106,7 +148,7 @@
     "programming"
    ],
    "posted_at": "2026-12-04T05:40:10+00:00",
-   "age_days": 2.1
+   "age_days": 2.6
   }
  ]
 }
