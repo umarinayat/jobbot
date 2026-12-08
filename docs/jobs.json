@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T02:44:48+00:00",
- "count": 5,
+ "generated_at": "2026-12-08T23:52:49+00:00",
+ "count": 4,
  "jobs": [
   {
    "title": "Full-Stack Developer",
@@ -48,31 +48,31 @@
     "datadog"
    ],
    "posted_at": "2026-11-29T18:56:57",
-   "age_days": 8.3
+   "age_days": 9.2
   },
   {
-   "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
-   "company": "Polara",
-   "url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
+   "title": "Lead AI Engineer (m/w/d) \u2013 Remote",
+   "company": "MAIA",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-47925",
    "location": "Berlin",
    "remote": true,
    "source": "arbeitnow",
-   "score": 12,
+   "score": 11,
    "matched_skills": [
-    "react",
     "typescript",
     "python",
+    "llm",
     "ai",
     "rag"
    ],
    "tags": [
     "remote",
-    "software development",
-    "permanent employment",
-    "professional / experienced"
+    "data scientist",
+    "unbefristeter arbeitsvertrag",
+    "teamleitung"
    ],
-   "posted_at": "2026-12-07T14:01:01+00:00",
-   "age_days": 0.5
+   "posted_at": "2026-12-08T17:30:50+00:00",
+   "age_days": 0.3
   },
   {
    "title": "Forward Deployed Engineer (Brisbane)",
@@ -93,7 +93,7 @@
     "programming"
    ],
    "posted_at": "2026-12-05T13:40:04+00:00",
-   "age_days": 2.5
+   "age_days": 3.4
   },
   {
    "title": "Software Engineer",
@@ -141,25 +141,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-06T16:00:20+00:00",
-   "age_days": 1.4
-  },
-  {
-   "title": "Staff Engineer, Mobile",
-   "company": "Healthie",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
-   "location": "Worldwide",
-   "remote": true,
-   "source": "remoteok",
-   "score": 4,
-   "matched_skills": [
-    "react",
-    "ai"
-   ],
-   "tags": [
-    "programming"
-   ],
-   "posted_at": "2026-12-04T05:40:10+00:00",
-   "age_days": 3.9
+   "age_days": 2.3
   }
  ]
 }
