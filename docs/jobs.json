@@ -1,32 +1,7 @@
 {
- "generated_at": "2026-12-09T12:15:46+00:00",
- "count": 8,
+ "generated_at": "2026-12-10T03:52:27+00:00",
+ "count": 3,
  "jobs": [
-  {
-   "title": "Full-Stack Entwickler:in (m/w/d)",
-   "company": "KassenKompass GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/kassenkompass-gmbh/full-stack-entwicklerin-berlin-105224",
-   "location": "Berlin",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 17,
-   "matched_skills": [
-    "react",
-    "node",
-    "node.js",
-    "typescript",
-    "javascript",
-    "python"
-   ],
-   "tags": [
-    "remote",
-    "software development",
-    "befristeter arbeitsvertrag",
-    "berufserfahren"
-   ],
-   "posted_at": "2026-12-09T10:01:25+00:00",
-   "age_days": 0.1
-  },
   {
    "title": "Full-Stack Developer",
    "company": "Fluence International, Inc.",
@@ -73,72 +48,7 @@
     "datadog"
    ],
    "posted_at": "2026-11-29T18:56:57",
-   "age_days": 9.7
-  },
-  {
-   "title": "Software Engineer, Applied AI",
-   "company": "Circuithub",
-   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-applied-ai-464399",
-   "location": "Remote",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 13,
-   "matched_skills": [
-    "react",
-    "typescript",
-    "python",
-    "fastapi",
-    "llm",
-    "ai"
-   ],
-   "tags": [
-    "software engineering",
-    "full time"
-   ],
-   "posted_at": "2026-12-09T09:40:08+00:00",
-   "age_days": 0.1
-  },
-  {
-   "title": "Forward Deployed Engineer (Brisbane)",
-   "company": "Assignar",
-   "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
-   "location": "Oceania",
-   "remote": true,
-   "source": "remoteok",
-   "score": 10,
-   "matched_skills": [
-    "react",
-    "typescript",
-    "next.js",
-    "postgres",
-    "ai"
-   ],
-   "tags": [
-    "programming"
-   ],
-   "posted_at": "2026-12-05T13:40:04+00:00",
-   "age_days": 3.9
-  },
-  {
-   "title": "Software Engineer, Front End & Design",
-   "company": "Circuithub",
-   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-front-end-design-153695",
-   "location": "Remote",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 8,
-   "matched_skills": [
-    "react",
-    "typescript",
-    "tailwind",
-    "ai"
-   ],
-   "tags": [
-    "software engineering",
-    "full time"
-   ],
-   "posted_at": "2026-12-09T09:40:08+00:00",
-   "age_days": 0.1
+   "age_days": 10.4
   },
   {
    "title": "Software Engineer",
@@ -186,45 +96,27 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-06T16:00:20+00:00",
-   "age_days": 2.8
+   "age_days": 3.5
   },
   {
-   "title": "Software Engineer, Computer Vision",
-   "company": "Circuithub",
-   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-computer-vision-168372",
+   "title": "Sales Engineer",
+   "company": "Artemis",
+   "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-sales-engineer-101340",
    "location": "Remote",
    "remote": true,
    "source": "arbeitnow",
-   "score": 4,
+   "score": 5,
    "matched_skills": [
     "python",
-    "ai"
+    "ai",
+    "azure"
    ],
    "tags": [
-    "software engineering",
+    "gtm",
     "full time"
    ],
-   "posted_at": "2026-12-09T09:40:08+00:00",
-   "age_days": 0.1
-  },
-  {
-   "title": "Software Engineer, Robotics",
-   "company": "Circuithub",
-   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-robotics-387379",
-   "location": "Remote",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 4,
-   "matched_skills": [
-    "python",
-    "ai"
-   ],
-   "tags": [
-    "software engineering",
-    "full time"
-   ],
-   "posted_at": "2026-12-09T09:40:08+00:00",
-   "age_days": 0.1
+   "posted_at": "2026-12-09T18:40:16+00:00",
+   "age_days": 0.4
   }
  ]
 }
