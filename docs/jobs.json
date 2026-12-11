@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T03:52:27+00:00",
- "count": 3,
+ "generated_at": "2026-12-11T06:20:23+00:00",
+ "count": 1,
  "jobs": [
   {
    "title": "Full-Stack Developer",
@@ -48,75 +48,7 @@
     "datadog"
    ],
    "posted_at": "2026-11-29T18:56:57",
-   "age_days": 10.4
-  },
-  {
-   "title": "Software Engineer",
-   "company": "BHG Financial",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
-   "location": "Remote, Florida",
-   "remote": true,
-   "source": "remoteok",
-   "score": 7,
-   "matched_skills": [
-    "react",
-    "typescript",
-    "azure"
-   ],
-   "tags": [
-    "dev",
-    "design",
-    "c sharp",
-    "react",
-    "redis",
-    "front end",
-    "education",
-    "full stack",
-    "docker",
-    "technical",
-    "customer support",
-    "testing",
-    "marketing",
-    "web dev",
-    "quality assurance",
-    "finance",
-    "c",
-    "git",
-    "typescript",
-    "api",
-    "microsoft",
-    "exec",
-    "ops",
-    "excel",
-    "stats",
-    "medical",
-    "engineer",
-    "recruiter",
-    "backend",
-    "digital nomad"
-   ],
-   "posted_at": "2026-12-06T16:00:20+00:00",
-   "age_days": 3.5
-  },
-  {
-   "title": "Sales Engineer",
-   "company": "Artemis",
-   "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-sales-engineer-101340",
-   "location": "Remote",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 5,
-   "matched_skills": [
-    "python",
-    "ai",
-    "azure"
-   ],
-   "tags": [
-    "gtm",
-    "full time"
-   ],
-   "posted_at": "2026-12-09T18:40:16+00:00",
-   "age_days": 0.4
+   "age_days": 11.5
   }
  ]
 }
