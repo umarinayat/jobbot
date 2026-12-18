@@ -1,5 +1,28 @@
 {
- "generated_at": "2026-12-17T18:10:44+00:00",
- "count": 0,
- "jobs": []
+ "generated_at": "2026-12-18T06:07:24+00:00",
+ "count": 1,
+ "jobs": [
+  {
+   "title": "Senior Software Engineer (UI/UX)",
+   "company": "FinStrat Management",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+   "location": "Asia",
+   "remote": true,
+   "source": "remoteok",
+   "score": 12,
+   "matched_skills": [
+    "react",
+    "typescript",
+    "javascript",
+    "next.js",
+    "tailwind",
+    "ai"
+   ],
+   "tags": [
+    "design"
+   ],
+   "posted_at": "2026-12-17T05:20:06+00:00",
+   "age_days": 1.0
+  }
+ ]
 }
