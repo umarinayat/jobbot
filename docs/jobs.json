@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T05:52:50+00:00",
- "count": 2,
+ "generated_at": "2026-12-19T17:25:50+00:00",
+ "count": 1,
  "jobs": [
   {
    "title": "Senior Software Engineer (UI/UX)",
@@ -22,26 +22,7 @@
     "design"
    ],
    "posted_at": "2026-12-17T05:20:06+00:00",
-   "age_days": 2.0
-  },
-  {
-   "title": "Junior Software/Data Engineer",
-   "company": "CoW DAO",
-   "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
-   "location": "Remote",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 4,
-   "matched_skills": [
-    "python",
-    "ai"
-   ],
-   "tags": [
-    "engineering",
-    "full time"
-   ],
-   "posted_at": "2026-12-18T21:40:12+00:00",
-   "age_days": 0.3
+   "age_days": 2.5
   }
  ]
 }
