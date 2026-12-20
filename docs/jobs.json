@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:50:24+00:00",
+ "generated_at": "2026-12-20T17:34:56+00:00",
  "count": 3,
  "jobs": [
   {
@@ -22,7 +22,7 @@
     "design"
    ],
    "posted_at": "2026-12-17T05:20:06+00:00",
-   "age_days": 3.0
+   "age_days": 3.5
   },
   {
    "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
@@ -41,7 +41,7 @@
     "full time"
    ],
    "posted_at": "2026-12-20T00:40:18+00:00",
-   "age_days": 0.2
+   "age_days": 0.7
   },
   {
    "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
@@ -60,7 +60,7 @@
     "full time"
    ],
    "posted_at": "2026-12-20T00:40:18+00:00",
-   "age_days": 0.2
+   "age_days": 0.7
   }
  ]
 }
