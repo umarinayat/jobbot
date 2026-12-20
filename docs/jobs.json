@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T17:25:50+00:00",
- "count": 1,
+ "generated_at": "2026-12-20T05:50:24+00:00",
+ "count": 3,
  "jobs": [
   {
    "title": "Senior Software Engineer (UI/UX)",
@@ -22,7 +22,45 @@
     "design"
    ],
    "posted_at": "2026-12-17T05:20:06+00:00",
-   "age_days": 2.5
+   "age_days": 3.0
+  },
+  {
+   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+   "company": "ElevenLabs",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+   "location": "Remote",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 4,
+   "matched_skills": [
+    "python",
+    "ai"
+   ],
+   "tags": [
+    "engineering & product",
+    "full time"
+   ],
+   "posted_at": "2026-12-20T00:40:18+00:00",
+   "age_days": 0.2
+  },
+  {
+   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "company": "ElevenLabs",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+   "location": "Remote",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 4,
+   "matched_skills": [
+    "python",
+    "ai"
+   ],
+   "tags": [
+    "engineering & product",
+    "full time"
+   ],
+   "posted_at": "2026-12-20T00:40:18+00:00",
+   "age_days": 0.2
   }
  ]
 }
