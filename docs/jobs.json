@@ -1,28 +1,24 @@
 {
- "generated_at": "2026-12-21T21:24:28+00:00",
+ "generated_at": "2026-12-22T07:15:04+00:00",
  "count": 1,
  "jobs": [
   {
-   "title": "Senior Software Engineer (UI/UX)",
-   "company": "FinStrat Management",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
-   "location": "Asia",
+   "title": "Staff Backend Engineer (Go), Application Lifecycle",
+   "company": "gitlab",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-application-lifecycle-459966",
+   "location": "Remote",
    "remote": true,
-   "source": "remoteok",
-   "score": 12,
+   "source": "arbeitnow",
+   "score": 4,
    "matched_skills": [
-    "react",
-    "typescript",
-    "javascript",
-    "next.js",
-    "tailwind",
+    "node",
     "ai"
    ],
    "tags": [
-    "design"
+    "platforms engineering"
    ],
-   "posted_at": "2026-12-17T05:20:06+00:00",
-   "age_days": 4.7
+   "posted_at": "2026-12-22T03:55:24+00:00",
+   "age_days": 0.1
   }
  ]
 }
