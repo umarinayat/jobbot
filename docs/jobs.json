@@ -1,24 +1,29 @@
 {
- "generated_at": "2026-12-22T07:15:04+00:00",
+ "generated_at": "2026-12-22T19:46:54+00:00",
  "count": 1,
  "jobs": [
   {
-   "title": "Staff Backend Engineer (Go), Application Lifecycle",
-   "company": "gitlab",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-application-lifecycle-459966",
-   "location": "Remote",
+   "title": "Senior Product Engineer",
+   "company": "sustaind GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719",
+   "location": "Berlin",
    "remote": true,
    "source": "arbeitnow",
-   "score": 4,
+   "score": 9,
    "matched_skills": [
-    "node",
-    "ai"
+    "react",
+    "typescript",
+    "postgres",
+    "llm"
    ],
    "tags": [
-    "platforms engineering"
+    "remote",
+    "software development",
+    "unbefristeter arbeitsvertrag",
+    "berufserfahren"
    ],
-   "posted_at": "2026-12-22T03:55:24+00:00",
-   "age_days": 0.1
+   "posted_at": "2026-12-22T14:30:36+00:00",
+   "age_days": 0.2
   }
  ]
 }
