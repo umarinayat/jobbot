@@ -1,5 +1,28 @@
 {
- "generated_at": "2026-12-23T06:49:49+00:00",
- "count": 0,
- "jobs": []
+ "generated_at": "2026-12-23T19:25:48+00:00",
+ "count": 1,
+ "jobs": [
+  {
+   "title": "Lead Software Engineer, Platform (m/f/d)",
+   "company": "RhymeQ Technologies GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/rhymeq-technologies-gmbh/lead-software-engineer-platform-karlsruhe-116800",
+   "location": "Berlin",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 7,
+   "matched_skills": [
+    "typescript",
+    "python",
+    "ai"
+   ],
+   "tags": [
+    "remote",
+    "software development",
+    "permanent employment",
+    "professional / experienced"
+   ],
+   "posted_at": "2026-12-23T16:17:22+00:00",
+   "age_days": 0.1
+  }
+ ]
 }
