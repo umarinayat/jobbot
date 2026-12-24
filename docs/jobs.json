@@ -1,122 +1,7 @@
 {
- "generated_at": "2026-12-24T06:58:26+00:00",
- "count": 6,
+ "generated_at": "2026-12-24T19:21:05+00:00",
+ "count": 1,
  "jobs": [
-  {
-   "title": "(Senior) Product Engineer \u2013 AI (m/f/d) \u2013 Remote",
-   "company": "MAIA",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
-   "location": "Berlin",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 11,
-   "matched_skills": [
-    "typescript",
-    "python",
-    "llm",
-    "ai",
-    "rag"
-   ],
-   "tags": [
-    "remote",
-    "software development",
-    "permanent employment (unbefristeter arbeitsvertrag)",
-    "professional / experienced"
-   ],
-   "posted_at": "2026-12-23T20:00:45+00:00",
-   "age_days": 0.5
-  },
-  {
-   "title": "(Senior) Software Engineer \u2013 AI (m/f/d) \u2013 Remote",
-   "company": "MAIA",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
-   "location": "Berlin",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 11,
-   "matched_skills": [
-    "typescript",
-    "python",
-    "llm",
-    "ai",
-    "rag"
-   ],
-   "tags": [
-    "remote",
-    "software development",
-    "permanent employment (unbefristeter arbeitsvertrag)",
-    "professional / experienced"
-   ],
-   "posted_at": "2026-12-23T20:00:45+00:00",
-   "age_days": 0.5
-  },
-  {
-   "title": "(Senior) AI Engineer (m/f/d) \u2013 Remote",
-   "company": "MAIA",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
-   "location": "Berlin",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 11,
-   "matched_skills": [
-    "typescript",
-    "python",
-    "llm",
-    "ai",
-    "rag"
-   ],
-   "tags": [
-    "remote",
-    "data scientist",
-    "permanent employment (unbefristeter arbeitsvertrag)",
-    "professional / experienced"
-   ],
-   "posted_at": "2026-12-23T20:00:45+00:00",
-   "age_days": 0.5
-  },
-  {
-   "title": "Staff AI Software Engineer",
-   "company": "Matchmatch",
-   "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
-   "location": "Remote",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 7,
-   "matched_skills": [
-    "typescript",
-    "python",
-    "ai"
-   ],
-   "tags": [
-    "software development",
-    "full time"
-   ],
-   "posted_at": "2026-12-24T00:40:11+00:00",
-   "age_days": 0.3
-  },
-  {
-   "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
-   "company": "Imnoo AG",
-   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
-   "location": "Remote job",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 7,
-   "matched_skills": [
-    "python",
-    "angular",
-    "ai",
-    "azure"
-   ],
-   "tags": [
-    "software department",
-    "remote",
-    "entry",
-    "fulltime permanent"
-   ],
-   "posted_at": "2026-12-23T18:31:30+00:00",
-   "age_days": 0.5
-  },
   {
    "title": "Senior Staff Software Engineer (R14418)",
    "company": "Oportun",
@@ -133,7 +18,7 @@
     "programming"
    ],
    "posted_at": "2026-12-23T02:40:22+00:00",
-   "age_days": 1.2
+   "age_days": 1.7
   }
  ]
 }
