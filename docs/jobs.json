@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-26T06:55:55+00:00",
- "count": 1,
+ "generated_at": "2026-12-26T17:54:15+00:00",
+ "count": 2,
  "jobs": [
+  {
+   "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+   "company": "epilot GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
+   "location": "Remote job",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 9,
+   "matched_skills": [
+    "react",
+    "typescript",
+    "javascript",
+    "azure"
+   ],
+   "tags": [
+    "tech",
+    "remote",
+    "experienced",
+    "fulltime"
+   ],
+   "posted_at": "2026-12-26T06:51:58+00:00",
+   "age_days": 0.5
+  },
   {
    "title": "Senior Staff Software Engineer (R14418)",
    "company": "Oportun",
@@ -18,7 +41,7 @@
     "programming"
    ],
    "posted_at": "2026-12-23T02:40:22+00:00",
-   "age_days": 3.2
+   "age_days": 3.6
   }
  ]
 }
