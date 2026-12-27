@@ -1,7 +1,50 @@
 {
- "generated_at": "2026-12-26T17:54:15+00:00",
- "count": 2,
+ "generated_at": "2026-12-27T06:48:00+00:00",
+ "count": 4,
  "jobs": [
+  {
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "location": "Remote",
+   "remote": true,
+   "source": "remoteok",
+   "score": 10,
+   "matched_skills": [
+    "react",
+    "typescript",
+    "postgres",
+    "llm",
+    "ai"
+   ],
+   "tags": [
+    "full stack",
+    "dev",
+    "design",
+    "react",
+    "front end",
+    "infosec",
+    "docker",
+    "technical",
+    "customer support",
+    "testing",
+    "marketing",
+    "quality assurance",
+    "finance",
+    "java",
+    "postgres",
+    "typescript",
+    "api",
+    "ops",
+    "sys admin",
+    "medical",
+    "engineer",
+    "backend",
+    "digital nomad"
+   ],
+   "posted_at": "2026-12-26T00:00:04+00:00",
+   "age_days": 1.3
+  },
   {
    "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
    "company": "epilot GmbH",
@@ -23,7 +66,26 @@
     "fulltime"
    ],
    "posted_at": "2026-12-26T06:51:58+00:00",
-   "age_days": 0.5
+   "age_days": 1.0
+  },
+  {
+   "title": "Software Engineer, Operations Research",
+   "company": "Circuithub",
+   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+   "location": "Remote",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 4,
+   "matched_skills": [
+    "python",
+    "ai"
+   ],
+   "tags": [
+    "software engineering",
+    "full time"
+   ],
+   "posted_at": "2026-12-26T21:40:12+00:00",
+   "age_days": 0.4
   },
   {
    "title": "Senior Staff Software Engineer (R14418)",
@@ -41,7 +103,7 @@
     "programming"
    ],
    "posted_at": "2026-12-23T02:40:22+00:00",
-   "age_days": 3.6
+   "age_days": 4.2
   }
  ]
 }
