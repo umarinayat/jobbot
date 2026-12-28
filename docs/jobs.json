@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:19:12+00:00",
+ "generated_at": "2026-12-28T07:39:36+00:00",
  "count": 2,
  "jobs": [
   {
@@ -43,7 +43,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-26T00:00:04+00:00",
-   "age_days": 1.8
+   "age_days": 2.3
   },
   {
    "title": "Senior Staff Software Engineer (R14418)",
@@ -61,7 +61,7 @@
     "programming"
    ],
    "posted_at": "2026-12-23T02:40:22+00:00",
-   "age_days": 4.7
+   "age_days": 5.2
   }
  ]
 }
