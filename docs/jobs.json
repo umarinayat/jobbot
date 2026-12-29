@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:09:30+00:00",
+ "generated_at": "2026-12-29T07:51:18+00:00",
  "count": 5,
  "jobs": [
   {
@@ -43,7 +43,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-26T00:00:04+00:00",
-   "age_days": 3.0
+   "age_days": 3.3
   },
   {
    "title": "Senior Software Engineer, Database Query Performance (SmithDB)",
@@ -64,7 +64,7 @@
     "full time"
    ],
    "posted_at": "2026-12-28T21:40:14+00:00",
-   "age_days": 0.1
+   "age_days": 0.4
   },
   {
    "title": "Android Engineer - Creative App",
@@ -83,7 +83,7 @@
     "full time"
    ],
    "posted_at": "2026-12-28T18:40:14+00:00",
-   "age_days": 0.2
+   "age_days": 0.5
   },
   {
    "title": "Mobile Engineer - ElevenMusic",
@@ -102,7 +102,7 @@
     "full time"
    ],
    "posted_at": "2026-12-28T18:40:14+00:00",
-   "age_days": 0.2
+   "age_days": 0.5
   },
   {
    "title": "Senior Staff Software Engineer (R14418)",
@@ -120,7 +120,7 @@
     "programming"
    ],
    "posted_at": "2026-12-23T02:40:22+00:00",
-   "age_days": 5.9
+   "age_days": 6.2
   }
  ]
 }
