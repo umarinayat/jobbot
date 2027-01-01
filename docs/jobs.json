@@ -1,7 +1,34 @@
 {
- "generated_at": "2027-01-01T07:49:47+00:00",
+ "generated_at": "2027-01-01T20:38:39+00:00",
  "count": 3,
  "jobs": [
+  {
+   "title": "KI-Entwickler Fullstack \u2013 KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+   "company": "Rockstardevelopers GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+   "location": "Berlin",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 20,
+   "matched_skills": [
+    "react",
+    "node",
+    "node.js",
+    "typescript",
+    "python",
+    "vue",
+    "angular",
+    "azure"
+   ],
+   "tags": [
+    "remote",
+    "software development",
+    "unbefristeter arbeitsvertrag",
+    "berufserfahren"
+   ],
+   "posted_at": "2027-01-01T14:02:16+00:00",
+   "age_days": 0.3
+  },
   {
    "title": "Founding Software Engineer",
    "company": "Neuroscale AI",
@@ -41,29 +68,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-29T16:01:06+00:00",
-   "age_days": 2.7
-  },
-  {
-   "title": "Senior Software Engineer (Typescript / Rust)",
-   "company": "Reactive Markets",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
-   "location": "Remote",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 12,
-   "matched_skills": [
-    "react",
-    "typescript",
-    "javascript",
-    "python",
-    "ai"
-   ],
-   "tags": [
-    "engineering",
-    "full time"
-   ],
-   "posted_at": "2027-01-01T03:40:14+00:00",
-   "age_days": 0.2
+   "age_days": 3.2
   },
   {
    "title": "Full Stack Software Engineer",
@@ -106,7 +111,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-26T00:00:04+00:00",
-   "age_days": 6.3
+   "age_days": 6.9
   }
  ]
 }
