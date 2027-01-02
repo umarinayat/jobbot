@@ -1,34 +1,7 @@
 {
- "generated_at": "2027-01-02T07:26:33+00:00",
- "count": 3,
+ "generated_at": "2027-01-02T18:49:35+00:00",
+ "count": 4,
  "jobs": [
-  {
-   "title": "KI-Entwickler Fullstack \u2013 KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
-   "company": "Rockstardevelopers GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
-   "location": "Berlin",
-   "remote": true,
-   "source": "arbeitnow",
-   "score": 20,
-   "matched_skills": [
-    "react",
-    "node",
-    "node.js",
-    "typescript",
-    "python",
-    "vue",
-    "angular",
-    "azure"
-   ],
-   "tags": [
-    "remote",
-    "software development",
-    "unbefristeter arbeitsvertrag",
-    "berufserfahren"
-   ],
-   "posted_at": "2027-01-01T14:02:16+00:00",
-   "age_days": 0.7
-  },
   {
    "title": "Founding Software Engineer",
    "company": "Neuroscale AI",
@@ -68,7 +41,7 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-29T16:01:06+00:00",
-   "age_days": 3.6
+   "age_days": 4.1
   },
   {
    "title": "Full Stack Software Engineer",
@@ -111,7 +84,46 @@
     "digital nomad"
    ],
    "posted_at": "2026-12-26T00:00:04+00:00",
-   "age_days": 7.3
+   "age_days": 7.8
+  },
+  {
+   "title": "Senior Software Engineer",
+   "company": "Hexa",
+   "url": "https://www.arbeitnow.com/jobs/companies/hexa/remote-senior-software-engineer-39372",
+   "location": "Remote",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 7,
+   "matched_skills": [
+    "typescript",
+    "next.js",
+    "mongodb"
+   ],
+   "tags": [
+    "filiz",
+    "full time"
+   ],
+   "posted_at": "2027-01-02T09:40:11+00:00",
+   "age_days": 0.4
+  },
+  {
+   "title": "Threat Research Engineer, Security Factory: Threat Research",
+   "company": "gitlab",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-threat-research-engineer-security-factory-threat-research-480662",
+   "location": "Remote",
+   "remote": true,
+   "source": "arbeitnow",
+   "score": 7,
+   "matched_skills": [
+    "python",
+    "langchain",
+    "ai"
+   ],
+   "tags": [
+    "sec engineering"
+   ],
+   "posted_at": "2027-01-02T12:55:25+00:00",
+   "age_days": 0.2
   }
  ]
 }
